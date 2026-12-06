@@ -20,7 +20,7 @@ jobs:
           sudo apt-get install -y cppcheck
 
       - name: Run Cppcheck
-        run: run: cppcheck --enable=all src/vulnerable_code.cpp src/secure_code.cpp
+        run:run: run: cppcheck --enable=all --suppress=missingIncludeSystem src/vulnerable_code.cpp src/secure_code.cpp
 
       - name: Set up Python
         uses: actions/setup-python@v5
